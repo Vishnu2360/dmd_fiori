@@ -1,0 +1,79 @@
+.sapMPageHeaderContent {
+    display: flex;
+    justify-content: flex-start !important;
+}
+
+
+.loginForm {
+    max-width: 420px;
+    margin: 3rem auto;
+    padding: .5rem;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.627);
+
+}
+
+/* Input spacing */
+.loginForm .sapMInputBase {
+    margin-bottom: .5rem;
+}
+
+.logo-image{
+
+    width: 60%;
+    max-height: 50px;
+    margin: 0 20%;
+
+
+}
+
+/* Title styling */
+.loginTitle {
+    font-size: 20px;
+    padding: 0 25%;
+    font-weight: 500;
+    margin: 10px 0;
+
+}
+
+.userlabel, .passwordlabel{
+    color: black;
+    font-weight: 400;
+}
+
+/* Ensure app content isn't hidden under the fixed header */
+/* body.sapUiBody {
+    padding-top: 48px;
+} */
+
+.globalHeaderBar .sapMImg{
+    margin-left: 8px;
+}
+.globalHeaderBar .sapMTitle{
+  font-weight:600;
+}
+
+  body.hasGlobalHeader {
+  padding-top: 48px;
+    
+} 
+
+
+#globalHeader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 228px;
+    width: 100%;
+    background: #877979bb;
+  /*  box-shadow: 0 2px 6px rgba(0,0,0,0.08);*/
+    z-index: 99999; /* Ensure it stays above other content */
+    background: transparent;
+    overflow: visible; 
+} 
+
+
+
+
